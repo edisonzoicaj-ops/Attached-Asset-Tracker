@@ -1,0 +1,29 @@
+Perfetto, Edison. Dato che sei nella schermata del **Replit Agent**, la via più veloce è descrivere esattamente cosa deve costruire basandoti sul tuo piano operativo "POD EMPIRE".
+Copia e incolla questo comando nel box **"Describe your idea..."** che vedi nel tuo screenshot:
+### 🚀 Il Prompt da usare in Replit Agent
+> "Build a premium e-commerce storefront for **MUGEN DROP**, an anime streetwear brand with a **Dark Manga aesthetic**.
+> **Tech Stack:** Next.js and Tailwind CSS.
+> **Design Requirements:**
+>  * **Palette:** Deep black, stark white, and blood red (#FF0000).
+>  * **Vibe:** Minimalist, bold typography, high-contrast visuals, inspired by Berserk and dark Seinen manga.
+>  * **Mobile-First:** Optimized for TikTok and Instagram traffic.
+> **Key Features:**
+>  * **Hero Section:** High-impact 'MUGEN DROP' branding with a 'Dark Edition' tagline.
+>  * **Product Grid:** Include the following items with their prices:
+>    * Mugen Oversize Hoodie - €49
+>    * Dark Manga T-Shirt (280g) - €32
+>    * Berserk Tribute Poster (A2) - €22
+>    * Void Tote Bag - €18
+>  * **Shopping Cart:** A functional sidebar cart to manage items.
+>  * **Navigation:** Links for 'Drops', 'Archive', and 'Cart'.
+> Ensure the code is clean and modular so I can easily sync it to **GitHub** and deploy to **Vercel**."
+> 
+### 🛠️ Prossimi Passi (Una volta che Replit ha finito)
+ 1. **Verifica il Design:** Controlla che il Replit Agent abbia usato i colori corretti (nero/bianco/rosso) e che i prezzi corrispondano al tuo piano operativo.
+ 2. **Sincronizza con GitHub:** * Clicca sull'icona **Git** nella barra laterale sinistra di Replit.
+   * Seleziona **"Create a Git Repo"**.
+   * Connetti il tuo account GitHub e fai il push del codice.
+ 3. **Deploy su Vercel:**
+   * Vai su vercel.com e importa il repository appena creato da GitHub.
+   * Vercel riconoscerà automaticamente che si tratta di un progetto Next.js e lo pubblicherà live in pochi secondi.
+Questo approccio ti permette di avere un sito **Headless** (senza i costi mensili di Shopify) mantenendo però l'automazione tramite **n8n** che hai pianificato per la gestione degli ordini e del contenuto.

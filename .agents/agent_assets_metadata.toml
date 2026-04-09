@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "ytOdgI-80e4muumm7btF9"
+uri = "file://artifacts/mugen-drop/public/hero.png"
+type = "image"
+title = "Dark cinematic manga brand background"
+
+[[generated]]
+id = "BD6oGGRe6B4jzQTqirX1G"
+uri = "file://artifacts/mugen-drop/public/hoodie.png"
+type = "image"
+title = "Dark streetwear oversize hoodie"
+
+[[generated]]
+id = "ielfMoBCBogUyid_B0WS1"
+uri = "file://artifacts/mugen-drop/public/tshirt.png"
+type = "image"
+title = "Dark manga streetwear t-shirt"
+
+[[generated]]
+id = "oo4L-_1SIA0ibRLhEFsRk"
+uri = "file://artifacts/mugen-drop/public/poster.png"
+type = "image"
+title = "Berserk tribute dark poster"
+
+[[generated]]
+id = "-buSOJp0i-JqQMtNZwFCV"
+uri = "file://artifacts/mugen-drop/public/totebag.png"
+type = "image"
+title = "Black canvas streetwear tote bag"
